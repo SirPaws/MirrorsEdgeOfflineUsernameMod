@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.11.35327.3
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "MirrorsEdgeOfflineUsernameMod", "MirrorsEdgeOfflineUsernameMod.vcxproj", "{2A96790A-E6C5-48FA-B211-627265D26DB0}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x86 = Debug|x86
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{2A96790A-E6C5-48FA-B211-627265D26DB0}.Debug|x86.ActiveCfg = Debug|Win32
+		{2A96790A-E6C5-48FA-B211-627265D26DB0}.Debug|x86.Build.0 = Debug|Win32
+		{2A96790A-E6C5-48FA-B211-627265D26DB0}.Release|x86.ActiveCfg = Release|Win32
+		{2A96790A-E6C5-48FA-B211-627265D26DB0}.Release|x86.Build.0 = Release|Win32
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {6EB891DA-4C4B-4313-A2FE-699F441F8DBD}
+	EndGlobalSection
+EndGlobal

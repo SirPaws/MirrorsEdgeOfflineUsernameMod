@@ -1,0 +1,11 @@
+﻿################################################################################
+# This .gitignore file was automatically created by Microsoft(R) Visual Studio.
+################################################################################
+
+/.vs/MirrorsEdgeOfflineUsernameMod
+/Debug
+/MirrorsE.2A96790A
+/Release
+*.aps
+/resource1.h
+*.user
